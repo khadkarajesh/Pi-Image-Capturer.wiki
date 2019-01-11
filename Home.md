@@ -2,7 +2,7 @@ Table of Contents
 =================
 
 * [Introduction](#Introduction)
-* Setup
+* [Setup](#Setup-raspbian) 
   * [Raspbian setup](#Setup-raspbian)
   * [Project Setup in GCP](#Project-Setup-in-GCP) 
   * [Device Authentication](#Device-Authentication)
