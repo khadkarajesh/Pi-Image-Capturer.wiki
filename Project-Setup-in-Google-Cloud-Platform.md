@@ -1,1 +1,0 @@
-project setup in google cloud platform
